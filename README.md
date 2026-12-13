@@ -49,6 +49,15 @@ cd taskmaster-pro
 
 Open `index.html` in your browser, or right-click it in Visual Studio Code and select **Open with Live Server** (requires the Live Server extension).
 
+## 📸 Screenshots
+
+### Home Screen
+
+![TaskMaster Pro home screen](screenshots/home.png)
+
+### Productivity Analytics
+
+![TaskMaster Pro analytics graph](screenshots/analytics.png)
 
 ## 🚀 Live Demo
 
